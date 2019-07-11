@@ -97,6 +97,4 @@ entities: {
             }
         },
     language_data: [{ 21: { … }, 22: { … } }],
-    languages: [{ … }, { … }],
-    skills: [{ … }, { … },{ … },],
     }
