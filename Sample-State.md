@@ -1,5 +1,6 @@
 ```
 entities: {
+    language_data: [{ 21: { … }, 22: { … } }],
     users: {
         18: {
             active: false,
@@ -96,5 +97,10 @@ entities: {
             username: "n9EyzdlG"
             }
         },
-    language_data: [{ 21: { … }, 22: { … } }],
+    errors: {
+        session: ["Incorrect username/password combination"],
+    },
+    session: {
+        id: 18
+       }
     }
